@@ -1,0 +1,11 @@
+variable "nic_name" {}
+variable "rg_location" {}
+variable "rg_name" {}
+variable "subnet_name" {}
+variable "vnet_name" {}
+variable "vm_name" {}
+variable "vm_size" {}
+variable "admin_username" {}
+variable "admin_password" {}
+variable "public_ip_name" {}
+variable "nsg_name" {}
